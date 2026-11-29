@@ -1,0 +1,2 @@
+Retired Nov 28 2026 (card f44321, stop using GitHub minutes). These ran on GitHub-hosted machines, each job billing a full Actions minute; they were already disabled or neutralized, or are replaced by local checks on William's Macs.
+To restore one: `git mv .github/retired-workflows/NAME.disabled .github/workflows/NAME` (and give it a self-hosted runs-on; hosted labels are refused by claude-user-config bin/founder-os/hosted-runner-check.py).
